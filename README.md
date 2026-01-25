@@ -28,3 +28,10 @@ python train_tree.py -t data/BDPE-1-treino-hist.npz -v data/BDPE-1-teste-hist.np
 ```bash
 python train_tree.py -t data/BDPE-1-treino-hist.npz -v data/BDPE-1-teste-hist.npz -m rf3 -o models/bdpe-1-rf3-model.pkl
 ```
+
+# Siamese Network
+
+To train a Siamese Network on the BDPI dataset, run the following command:
+```bash
+python train_siamese.py -t data/BDPI/treino -v data/BDPI/teste -s 225 -c 7 -e 50 -b 32 -s 128
+```
